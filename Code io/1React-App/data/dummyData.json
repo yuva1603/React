@@ -1,0 +1,33 @@
+
+{
+"courses" : [
+    {
+        "id" : 1,
+        "name" : "HTML",
+        "price" : 199,
+        "image" : "http://localhost:3000/assets/1.png" ,
+        "rating": 4 
+    },
+    {
+        "id" : 2,
+        "name" : "CSS",
+        "price" :199,
+        "image" : "http://localhost:3000/assets/2.jpg" ,
+        "rating": 4 
+    },
+    {
+        "id" : 3,
+        "name" : "JavaScript",
+        "price" : 499 ,
+        "image" : "http://localhost:3000/assets/3.jpg" ,
+        "rating": 5
+    },
+    {
+        "id" : 4,
+        "name" : "Tailwindcss",
+        "price" : 250,
+        "image" : "http://localhost:3000/assets/1.png",
+        "rating" : 4
+    }
+]
+}
